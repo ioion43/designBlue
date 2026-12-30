@@ -1,0 +1,23 @@
+
+  :root { --blue:#1f2fbf; --ink:#14183a; --paper:#f7f8fc; --line:#d9dcee; }
+  body { font-family:'IBM Plex Sans KR',sans-serif; color:var(--ink); background:var(--paper); }
+  .brand, h2, .carousel-caption h3 { font-family:'Gowun Batang',serif; }
+  .navbar { background:#fff; border-bottom:1px solid var(--line); }
+  .brand { color:var(--blue); font-size:1.5rem; }
+  .btn-blue { background:var(--blue); color:#fff; border-radius:0; }
+  .btn-blue:hover { background:var(--ink); color:#fff; }
+  .hero-img { display:block; width:100%; height:min(56vw,480px); object-fit:cover; }
+  .carousel-item::after { content:""; position:absolute; inset:0; background:linear-gradient(transparent 45%, rgba(10,14,50,.55)); }
+  .carousel-caption { z-index:1; }
+  .carousel-caption { left:6%; right:6%; text-align:left; text-shadow:0 1px 8px rgba(0,0,0,.45); }
+  .board h2 { font-size:1.35rem; }
+  .board-head { border-bottom:2px solid var(--blue); }
+  .board li { border-bottom:1px solid var(--line); }
+  .board a { color:var(--ink); text-decoration:none; }
+  .board li a:hover { color:var(--blue); }
+  footer { background:var(--ink); color:#c9cdea; }
+  .page-head { background:var(--blue); color:#fff; padding:56px 0; }
+  .form-control,.form-select { border-radius:0; }
+  .point { border-top:2px solid var(--blue); padding-top:16px; }
+  .pointed { background:url("/images/vi01.jpg") no-repeat center / cover; height:400px; margin-bottom:80px; }
+  @media print { .no-print { display:none; } }

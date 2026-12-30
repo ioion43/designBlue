@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>거래게시판 · 디자인 블루</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=IBM+Plex+Sans+KR:wght@400;600&display=swap" rel="stylesheet">
+    <link href="/css/style.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand brand" href="/">디자인 블루</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="메뉴 열기">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item"><a class="nav-link" href="/start.html">시작하기</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/trade.html">거래게시판</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/tips.html">팁 공유 게시판</a></li>
+                </ul>
+                <a class="nav-link me-3 py-2" href="/login.html">로그인</a>
+                <a class="btn btn-blue btn-sm px-3" href="/signup.html">회원가입</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-head">
+        <div class="container">
+            <h2>거래게시판</h2>
+            <p class="m-0">외주 의뢰를 확인하고 지원하세요</p>
+        </div>
+    </header>
+    <main class="container py-5">
+        <div class="table-responsive">
+            <table class="table table-hover align-middle">
+                <thead>
+                    <tr>
+                        <th>상태</th>
+                        <th>제목</th>
+                        <th>분야</th>
+                        <th>예산</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>모집 중</td>
+                        <td>카페 브랜드 BI 리뉴얼</td>
+                        <td>브랜딩</td>
+                        <td>350만 원</td>
+                    </tr>
+                    <tr>
+                        <td>모집 중</td>
+                        <td>화장품 상세페이지 5종</td>
+                        <td>상세페이지</td>
+                        <td>200만 원</td>
+                    </tr>
+                    <tr>
+                        <td>협의 중</td>
+                        <td>앱 UI 디자인 (20화면)</td>
+                        <td>UI/UX</td>
+                        <td>600만 원</td>
+                    </tr>
+                    <tr>
+                        <td>마감</td>
+                        <td>전시 포스터·리플렛</td>
+                        <td>편집</td>
+                        <td>120만 원</td>
+                    </tr>
+                    <tr>
+                        <td>모집 중</td>
+                        <td>카페 브랜드 BI 리뉴얼</td>
+                        <td>브랜딩</td>
+                        <td>350만 원</td>
+                    </tr>
+                    <tr>
+                        <td>모집 중</td>
+                        <td>화장품 상세페이지 5종</td>
+                        <td>상세페이지</td>
+                        <td>200만 원</td>
+                    </tr>
+                    <tr>
+                        <td>협의 중</td>
+                        <td>앱 UI 디자인 (20화면)</td>
+                        <td>UI/UX</td>
+                        <td>600만 원</td>
+                    </tr>
+                    <tr>
+                        <td>마감</td>
+                        <td>전시 포스터·리플렛</td>
+                        <td>편집</td>
+                        <td>120만 원</td>
+                    </tr>
+                    <tr>
+                        <td>모집 중</td>
+                        <td>카페 브랜드 BI 리뉴얼</td>
+                        <td>브랜딩</td>
+                        <td>350만 원</td>
+                    </tr>
+                    <tr>
+                        <td>모집 중</td>
+                        <td>화장품 상세페이지 5종</td>
+                        <td>상세페이지</td>
+                        <td>200만 원</td>
+                    </tr>
+                    <tr>
+                        <td>협의 중</td>
+                        <td>앱 UI 디자인 (20화면)</td>
+                        <td>UI/UX</td>
+                        <td>600만 원</td>
+                    </tr>
+                    <tr>
+                        <td>마감</td>
+                        <td>전시 포스터·리플렛</td>
+                        <td>편집</td>
+                        <td>120만 원</td>
+                    </tr>
+                </tbody>
+            </table>
+            <nav aria-label="Page navigation example">
+                <ul class="pagination">
+                <li class="page-item"><a class="page-link" href="#">Previous</a></li>
+                <li class="page-item"><a class="page-link" href="#">1</a></li>
+                <li class="page-item"><a class="page-link" href="#">2</a></li>
+                <li class="page-item"><a class="page-link" href="#">3</a></li>
+                <li class="page-item"><a class="page-link" href="#">4</a></li>
+                <li class="page-item"><a class="page-link" href="#">5</a></li>
+                <li class="page-item"><a class="page-link" href="#">Next</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="text-end"><button class="btn btn-blue">글쓰기</button></div>
+    </main>
+    <footer class="py-4">
+        <div class="container small">디자인 블루 · 중급·고급 디자이너를 위한 외주 거래 공간 (발표용 프로토타입)</div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,19 @@
+server:
+  port: 8081
+
+spring:
+  datasource:
+    url: jdbc:oracle:thin:@//localhost:1521/XEPDB1  # 11g는 XE, 23ai Free는 FREEPDB1
+    username: study
+    password: "987654"
+  mvc:
+    view:
+      prefix: /WEB-INF/views/
+      suffix: .jsp
+
+mybatis:
+  configuration:
+    map-underscore-to-camel-case: true
+    jdbc-type-for-null: "NULL"   # 따옴표 필수
+  mapper-locations: classpath:mapper/*.xml
+
